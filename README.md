@@ -1,2 +1,2 @@
 # SQL
-Relaational Databases Homework
+Relational Databases Homework
